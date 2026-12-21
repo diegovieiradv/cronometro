@@ -1,78 +1,23 @@
-# ⏱️ Projeto Cronômetro
+# Cronômetro
 
-Um cronômetro digital moderno e responsivo desenvolvido com tecnologias web fundamentais. Este projeto oferece uma interface intuitiva para medição de tempo, perfeito para uso em atividades físicas, estudos ou qualquer situação que necessite de controle preciso do tempo.
+Cronômetro digital de navegador feito para praticar eventos, temporizadores e atualização da tela com JavaScript. Mede tempo decorrido: não é uma contagem regressiva.
 
-## 📱 Preview do Projeto
+![Ilustração de um cronômetro digital](assets/%E2%80%94Pngtree%E2%80%94realistic%20digital%20stopwatch_6755315.png)
 
-![Preview do Cronômetro](./assets/—Pngtree—realistic digital stopwatch_6755315.png)
+*Ilustração de referência mantida do repositório original (Pngtree); não é captura da aplicação.*
 
-## 🚀 Tecnologias Utilizadas
+## Como usar
 
-- **HTML5**: Estruturação semântica do conteúdo
-- **CSS3**: Estilização moderna com:
-  - Flexbox para layout responsivo
-  - Media Queries para adaptação mobile
-  - Variáveis CSS para consistência visual
-  - Fonte personalizada (Orbitron) para visual digital
-  - Background personalizado
-- **JavaScript**: Lógica do cronômetro com:
-  - Manipulação do DOM
-  - Funções de tempo
-  - Eventos de interação
+Abra [`index.html`](index.html) no navegador. Não há instalação, servidor ou banco de dados.
 
-## ⚙️ Funcionalidades
+- **Start:** inicia ou retoma a contagem. Novos cliques não criam intervalos concorrentes.
+- **Stop:** pausa e conserva o valor exibido.
+- **Reset:** interrompe e zera o cronômetro.
 
-- Iniciar contagem do tempo
-- Pausar contagem
-- Reiniciar cronômetro
-- Design responsivo (adaptável a diferentes tamanhos de tela)
-- Interface intuitiva e moderna
-- Visualização clara dos dígitos
+## Como funciona
 
-## 💻 Como Usar
+O [HTML](index.html) contém o visor e os controles. O [CSS](styles.css) aplica a fonte Orbitron e ajusta os tamanhos em telas estreitas. O [JavaScript](script.js) usa `setInterval` para avançar o contador em passos de 10 ms e atualiza horas, minutos, segundos e milissegundos no visor.
 
-1. Clone este repositório:
+O projeto é didático. Como soma intervalos fixos, o contador pode atrasar se o navegador reduzir a frequência de execução, por exemplo em uma aba em segundo plano. O estado não é salvo ao recarregar a página.
 
-```bash
-git clone [URL-do-seu-repositório]
-```
-
-2. Abra o arquivo `index.html` em seu navegador preferido
-
-3. Utilize os botões para controlar o cronômetro:
-   - Start: Inicia a contagem
-   - Stop: Pausa a contagem
-   - Reset: Reinicia o cronômetro para zero
-
-## 📱 Responsividade
-
-O projeto é totalmente responsivo e se adapta a diferentes tamanhos de tela:
-
-- Desktop: Visualização completa com tamanhos otimizados
-- Mobile: Interface adaptada para melhor experiência em dispositivos móveis
-
-## 🎨 Personalização
-
-O projeto utiliza uma combinação de cores modernas e fontes específicas para criar uma experiência visual agradável:
-
-- Fonte Orbitron para o visual digital
-- Background personalizado
-- Cores contrastantes para melhor legibilidade
-
-## 🤝 Contribuição
-
-Contribuições são sempre bem-vindas! Sinta-se à vontade para:
-
-1. Fazer um fork do projeto
-2. Criar uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
-3. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
-4. Push para a branch (`git push origin feature/AmazingFeature`)
-5. Abra um Pull Request
-
-## 📝 Licença
-
-Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalhes.
-
----
-
-⌨️ Desenvolvido com ❤️ por [Seu Nome]
+[Licença do código](LICENSE)
